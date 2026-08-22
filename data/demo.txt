@@ -1,0 +1,7 @@
+Este laboratorio implementa un chat RAG 100% local.
+
+Stack: Python, LangChain, Chroma y Ollama.
+Modelos: Qwen 2.5 3B para generar texto y nomic-embed-text para embeddings.
+
+El sistema indexa archivos .txt y .md de la carpeta data/.
+Las respuestas deben basarse solo en los documentos recuperados, no en conocimiento general del modelo.

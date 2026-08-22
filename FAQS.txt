@@ -1,0 +1,24 @@
+FAQ - my-rag
+
+Q: ¿Cómo añado más info para que la IA la use?
+A:
+1. Pon o edita archivos en la carpeta data/ (.txt o .md)
+2. Ejecuta: python ingest.py
+3. Habla con la IA: python chat.py
+
+Sin el paso 2, Chroma no se actualiza y la IA sigue con la info antigua.
+
+Q: ¿Por qué no uso "ollama run qwen"?
+A: Ollama solo carga el modelo. No ve data/ ni Chroma. El RAG (ingest + chat) es lo que le pasa el contexto de tus archivos.
+
+Q: ¿Cómo salgo del chat?
+A: Escribe: salir
+
+Q: ¿Qué archivos se indexan?
+A: Todos los .txt y .md dentro de data/ (incluye subcarpetas).
+
+Q: ¿Para qué sirve cada script?
+A:
+- ingest.py  → indexa data/ en Chroma
+- chat.py    → chat interactivo con contexto RAG
+- query.py   → solo busca y muestra chunks (sin LLM)
